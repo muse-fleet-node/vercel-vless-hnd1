@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","functions":{"api/vless.js":{"maxDuration":300}},"regions":["hnd1"]}
